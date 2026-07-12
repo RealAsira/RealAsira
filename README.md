@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 |$\color{Orange}{\textsf{Self.Hobbies}}$|$\color{Teal}{\textsf{Violin, Crafts, Gaming, Star Trek}}$|
 |||
 |$\color{Gray}{\textsf{Contact}}$|$\color{Gray}{\textsf{}}$|
-|$\color{Orange}{\textsf{Contact.Email}}$|asira@asira.dev|
-|$\color{Orange}{\textsf{Contact.Site}}$|$\color{Teal}{\textsf{Visit asira.dev}}$|
 |||
 
 <!--
